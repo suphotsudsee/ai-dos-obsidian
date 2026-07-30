@@ -1,9 +1,9 @@
 # Session Handoff
 
 - Last updated: 2026-07-30
-- Current state: AI-DOS และ Obsidian LLM Wiki vault ถูกตั้งค่าใน repository เดียวกัน
+- Current state: AI-DOS และ Obsidian LLM Wiki vault อยู่บน `main` พร้อมคู่มือใช้งาน
 - Active task: เปิด vault ใน Obsidian และเริ่ม ingest source ถัดไป
-- Working tree expectations: ไฟล์ทั้งหมดเป็น baseline ใหม่และยังไม่ได้ commit
+- Working tree expectations: สะอาดหลัง commit README ฉบับสมบูรณ์
 
 ## Completed
 
@@ -12,13 +12,14 @@
 - สร้าง workflow ก่อน/ระหว่าง/หลังแก้โค้ดและ quality gates
 - สร้าง navigation, templates, Obsidian core configuration และ LLM Wiki schema
 - ingest source record ของ Karpathy LLM Wiki และสร้าง synthesized concept page
+- เพิ่มคู่มือ README สำหรับเริ่มโปรเจกต์ ใช้งานประจำวัน และบำรุงรักษาระบบ
 
 ## Next actions
 
 1. เปิดโฟลเดอร์นี้เป็น vault ใน Obsidian
 2. ตรวจ Settings: Files and links, Daily notes, Templates และ Editor
 3. เพิ่ม source ใหม่ทีละรายการตาม `50 Wiki/SCHEMA.md`
-4. ตัดสินใจว่าจะ commit baseline หรือไม่
+4. กำหนด backup/sync policy ของ vault
 
 ## Known risks and blockers
 

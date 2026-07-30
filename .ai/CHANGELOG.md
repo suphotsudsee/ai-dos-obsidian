@@ -11,6 +11,8 @@
 - เพิ่ม Obsidian vault สำหรับงานและ LLM Wiki domain
 - เพิ่ม core configuration, navigation notes, Wiki governance และ templates
 - เพิ่ม `.gitattributes` เพื่อรักษา LF และ raw-source hash ข้ามระบบปฏิบัติการ
+- เพิ่ม `README.md` ฉบับสมบูรณ์ ครอบคลุม setup, AI-DOS, Obsidian, LLM Wiki,
+  verification, Git, safety และ troubleshooting
 
 ### Verification
 
